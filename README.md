@@ -172,6 +172,7 @@ but they highlight the ecosystem's creativity and potential while further demons
 
 Community-made reusable packages, frameworks, and components that extend what you can build with Flet — routing, state management, forms, theming, and UI.
 
+- [flet-3d](https://github.com/osamalzabidi/flet-3d) - Vectorized 3D and 2D software rendering and rigid-body physics engine for Flet powered by NumPy and Flet Canvas, with `.obj`/`.mtl` and `.svg` importers.
 - [flet-asp](https://github.com/brunobrown/flet-asp) - Riverpod-inspired reactive state management using atoms, selectors, and actions.
 - [flet-cacheimg](https://github.com/ReYaNOW/flet-cacheimg) - Drop-in CacheImage and CacheCircleAvatar controls that cache network images on disk.
 - [flet-carousel](https://github.com/naderidev/flet-carousel) - Carousel slider controls.
