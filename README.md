@@ -192,10 +192,10 @@ Community-made reusable packages, frameworks, and components that extend what yo
 - [flet-route](https://github.com/saurabhwadekar/flet_route) - ExpressJS-style dynamic routing with URL path parameters.
 - [FletRouter](https://github.com/50Bytes-dev/flet-router) - FastAPI-style routing for Flet.
 - [flet-stack](https://github.com/fasilwdr/flet-stack) - Decorator-based routing with automatic view stacking.
-- [flet-stacked](https://github.com/omamkaz/flet-stacked) - Control for managing multiple pages with animated transitions.
+- [flet-stacked](https://github.com/osamalzabidi/flet-stacked) - A custom Flet control for managing multiple routes with smooth, animated transitions.
 - [Flet StoryBoard](https://github.com/SKbarbon/Flet_StoryBoard) - Visual UI builder for Flet front-ends.
 - [flet-toast](https://github.com/webtechmoz/flet-toast) - Customizable toast notifications with configurable position and duration.
-- [flet-wcolors](https://github.com/omamkaz/flet-wcolors) - Named color collection for use in apps.
+- [flet-wcolors](https://github.com/osamalzabidi/flet-wcolors) - Named color collection for use in apps.
 - [flet-wizards](https://github.com/Alisonsantos77/flet-wizards) - Ready-made multi-step wizard templates with reactive state and theming.
 - [FletX](https://github.com/AllDotPy/FletX) - GetX-inspired reactive framework: state management, routing, dependency injection, and a CLI.
 - [fluentflet](https://github.com/Bbalduzz/fluentflet) - Microsoft Fluent Design System component library.
@@ -216,7 +216,7 @@ Community-made open-source apps and projects built with Flet — browse them to 
 - [Flet Base](https://github.com/TonyXdZ/flet-base) - Starter app with multiple pages and basic auth to jump-start a project.
 - [Flet Media Library App](https://github.com/fazi-gondal/Flet-media-library/tree/main/examples/media_library_demo) - Full-featured production Flet application showcasing device media browsing, thumbnails, playback, camera and audio capture, permissions, media mutations, live updates, and automated testing with `flet-media-library`.
 - [flet_projects](https://github.com/LineIndent/flet_projects) - Collection of applications built with Flet.
-- [flet-timer](https://github.com/omamkaz/flet-timer) - Example countdown timer using threads for real-time updates.
+- [flet-chrono](https://github.com/osamalzabidi/flet-chrono) - Interruptible repeating timer, debounce, and throttle utilities for Python & Flet.
 - [iBackep](https://github.com/redromnon/iBackep) - Lightweight GUI backup manager for iPhone and iPad on Linux.
 - [Ki-nTree](https://github.com/sparkmicro/Ki-nTree) - Fast part creation for KiCad and InvenTree.
 - [myPeriod](https://codeberg.org/etux/myPeriod) - Menstrual cycle tracking app.
