@@ -162,6 +162,7 @@ but they highlight the ecosystem's creativity and potential while further demons
 - [flet-notifications](https://github.com/Nwokike/flet-notifications) - Local notifications with scheduling, channels and action callbacks across six platforms. Wraps [`flutter_local_notifications`](https://pub.dev/packages/flutter_local_notifications).
 - [flet-onesignal](https://github.com/brunobrown/flet-onesignal) - Push notifications and in-app messaging. Wraps [`onesignal_flutter`](https://pub.dev/packages/onesignal_flutter).
 - [flet-open-file](https://github.com/creeper19472/flet-open-file) - Open files with the device's native handler app. Wraps [`open_file`](https://pub.dev/packages/open_file).
+- [flet-quick-actions](https://github.com/osamalzabidi/flet-quick-actions) - Home-Screen Quick Actions service. Wraps [`quick_actions`](https://pub.dev/packages/quick_actions).
 - [flet-sherpa-onnx](https://github.com/SamYuan1990/flet_sherpa_onnx) - On-device speech-to-text. Wraps [`sherpa_onnx`](https://pub.dev/packages/sherpa_onnx).
 - [flet-terminal](https://github.com/Nwokike/flet-terminal) - Cross-platform terminal control with themes, search, and mobile extra keys. Wraps [`xterm`](https://pub.dev/packages/xterm).
 - [flet-webview-all](https://github.com/zaim-tech/flet-webview-all) - Embeds web content across multiple platforms in Flet apps. Wraps [`webview_all`](https://pub.dev/packages/webview_all)
@@ -172,13 +173,14 @@ but they highlight the ecosystem's creativity and potential while further demons
 
 Community-made reusable packages, frameworks, and components that extend what you can build with Flet — routing, state management, forms, theming, and UI.
 
-- [flet-3d](https://github.com/osamalzabidi/flet-3d) - Vectorized 3D and 2D software rendering and rigid-body physics engine for Flet powered by NumPy and Flet Canvas, with `.obj`/`.mtl` and `.svg` importers.
+- [flet-3d](https://github.com/osamalzabidi/flet-3d) - Vectorized 3D and 2D software rendering and rigid-body physics engine powered by NumPy and Flet Canvas, with `.obj`/`.mtl` and `.svg` importers.
 - [flet-asp](https://github.com/brunobrown/flet-asp) - Riverpod-inspired reactive state management using atoms, selectors, and actions.
 - [flet-cacheimg](https://github.com/ReYaNOW/flet-cacheimg) - Drop-in CacheImage and CacheCircleAvatar controls that cache network images on disk.
 - [flet-carousel](https://github.com/naderidev/flet-carousel) - Carousel slider controls.
 - [flet-components](https://github.com/Duz-Dev/flet_component) - Collection of pre-styled UI components that extend Flet's native controls.
 - [flet-contrib](https://github.com/flet-dev/flet-contrib) - Community-contributed Flet controls.
 - [FletCustomRepo](https://github.com/LegendaryPistachio/FletCustomRepo) - Custom components, UI templates, and animation effects.
+- [flet-chrono](https://github.com/osamalzabidi/flet-chrono) - Interruptible repeating timer, debounce, and throttle utilities.
 - [flet-easy](https://github.com/Daxexs/flet-easy) - App framework with routing, middleware, JWT, and route protection.
 - [flet-form](https://github.com/50Bytes-dev/flet-form) - User input validation.
 - [FletifyHTML](https://github.com/Benitmulindwa/FletifyHTML) - Converts HTML content into Flet code.
@@ -216,7 +218,6 @@ Community-made open-source apps and projects built with Flet — browse them to 
 - [Flet Base](https://github.com/TonyXdZ/flet-base) - Starter app with multiple pages and basic auth to jump-start a project.
 - [Flet Media Library App](https://github.com/fazi-gondal/Flet-media-library/tree/main/examples/media_library_demo) - Full-featured production Flet application showcasing device media browsing, thumbnails, playback, camera and audio capture, permissions, media mutations, live updates, and automated testing with `flet-media-library`.
 - [flet_projects](https://github.com/LineIndent/flet_projects) - Collection of applications built with Flet.
-- [flet-chrono](https://github.com/osamalzabidi/flet-chrono) - Interruptible repeating timer, debounce, and throttle utilities for Python & Flet.
 - [iBackep](https://github.com/redromnon/iBackep) - Lightweight GUI backup manager for iPhone and iPad on Linux.
 - [Ki-nTree](https://github.com/sparkmicro/Ki-nTree) - Fast part creation for KiCad and InvenTree.
 - [myPeriod](https://codeberg.org/etux/myPeriod) - Menstrual cycle tracking app.
