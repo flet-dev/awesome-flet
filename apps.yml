@@ -217,6 +217,14 @@ apps:
     source: https://github.com/Twilight0/org.weeknum
     tags: [calendar, productivity, widget]
 
+  - name: Yola Çık
+    tagline: Discovers hiking and cycling routes, records outings with GPS, and connects people through outdoor groups and events.
+    platforms: [android]
+    stores:
+      google_play: https://play.google.com/store/apps/details?id=com.benceemerik.yola
+    website: https://yolacik-app.onrender.com/
+    tags: [hiking, cycling, gps, outdoors]
+
   - name: GTrans
     tagline: Desktop translation companion for Google Translate, without the browser history clutter.
     platforms: [windows, macos, linux]
