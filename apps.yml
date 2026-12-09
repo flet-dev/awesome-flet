@@ -25,13 +25,14 @@ apps:
     source: https://github.com/Nwokike/akili-app
     tags: [education, study, ai]
 
-  - name: Collab Shell
-    tagline: Runs cloud notebooks and interactive terminals and manages files from a mobile device.
-    platforms: [android]
+  - name: Co-Tower
+    tagline: Desktop companion for monitoring GitHub Copilot tasks, seat usage, and organization events.
+    platforms: [windows, linux]
     stores:
-      google_play: https://play.google.com/store/apps/details?id=ng.kiri.collabshell
-    source: https://github.com/Nwokike/CollabShell
-    tags: [developer-tools, notebooks, terminal]
+      microsoft_store: https://apps.microsoft.com/detail/9nl06gx6j83p
+      snap_store: https://snapcraft.io/co-tower
+    website: https://etz-hadaat.github.io/Co-Tower/
+    tags: [developer-tools, github-copilot, monitoring]
 
   - name: CodeUA
     tagline: A daily 9:00 AM minute-of-silence app to collectively commemorate those who lost their lives in the war in Ukraine.
@@ -41,14 +42,13 @@ apps:
     website: https://www.foundation101.org
     tags: [commemoration, ukraine]
 
-  - name: Co-Tower
-    tagline: Desktop companion for monitoring GitHub Copilot tasks, seat usage, and organization events.
-    platforms: [windows, linux]
+  - name: Collab Shell
+    tagline: Runs cloud notebooks and interactive terminals and manages files from a mobile device.
+    platforms: [android]
     stores:
-      microsoft_store: https://apps.microsoft.com/detail/9nl06gx6j83p
-      snap_store: https://snapcraft.io/co-tower
-    website: https://etz-hadaat.github.io/Co-Tower/
-    tags: [developer-tools, github-copilot, monitoring]
+      google_play: https://play.google.com/store/apps/details?id=ng.kiri.collabshell
+    source: https://github.com/Nwokike/CollabShell
+    tags: [developer-tools, notebooks, terminal]
 
   - name: Damning Details
     tagline: A murder-mystery game where you question suspects, search for evidence and prove who did it.
@@ -98,6 +98,15 @@ apps:
       snap_store: https://snapcraft.io/graph-agent-ui
     website: https://etz-hadaat.github.io/Graph-Agent-UI-v2/
     tags: [developer-tools, ai, langgraph]
+
+  - name: GTrans
+    tagline: Desktop translation companion for Google Translate, without the browser history clutter.
+    platforms: [windows, macos, linux]
+    stores:
+      other: https://github.com/osamalzabidi/gtrans/releases
+    source: https://github.com/osamalzabidi/gtrans
+    website: https://github.com/osamalzabidi/gtrans#readme
+    tags: [translation, productivity, privacy]
 
   - name: Helpful Sudoku
     tagline: Browser-based Classic and X Sudoku game with adjustable assistance, explanatory hints, puzzle import, and multiple difficulty levels.
@@ -224,12 +233,3 @@ apps:
       google_play: https://play.google.com/store/apps/details?id=com.benceemerik.yola
     website: https://yolacik-app.onrender.com/
     tags: [hiking, cycling, gps, outdoors]
-
-  - name: GTrans
-    tagline: Desktop translation companion for Google Translate, without the browser history clutter.
-    platforms: [windows, macos, linux]
-    stores:
-      other: https://github.com/osamalzabidi/gtrans/releases
-    source: https://github.com/osamalzabidi/gtrans
-    website: https://github.com/osamalzabidi/gtrans#readme
-    tags: [translation, productivity, privacy]
