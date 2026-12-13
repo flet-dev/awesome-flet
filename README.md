@@ -222,6 +222,7 @@ Community-made open-source apps and projects built with Flet — browse them to 
 - [flet_projects](https://github.com/LineIndent/flet_projects) - Collection of applications built with Flet.
 - [iBackep](https://github.com/redromnon/iBackep) - Lightweight GUI backup manager for iPhone and iPad on Linux.
 - [Ki-nTree](https://github.com/sparkmicro/Ki-nTree) - Fast part creation for KiCad and InvenTree.
+- [MotoCheck](https://github.com/muhammadbindawar/motocheck) - Motorcycle pre-ride inspection checklist with ride verdicts, offline history, and an AI mechanic that explains faults.
 - [myPeriod](https://codeberg.org/etux/myPeriod) - Menstrual cycle tracking app.
 - [Passport Photo Studio](https://github.com/ProfMohsinKhan/Passport-size-photo-maker) - Local-first desktop app for preparing passport photos, replacing backgrounds, generating A4 print sheets, and exporting JPG, PNG, or PDF files.
 - [PrePaste](https://github.com/TheAnshulPrakash/PrePaste) - Clipboard privacy assistant that detects and redacts sensitive data before you paste it.
