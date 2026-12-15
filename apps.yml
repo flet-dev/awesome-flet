@@ -188,7 +188,7 @@ apps:
     tags: [audio, recorder, utilities]
 
   - name: Sherlock
-    tagline: Searches for public social media profiles by username across 5,200+ social networks.
+    tagline: Searches for public social media profiles by username across 11,000+ social networks.
     platforms: [android]
     stores:
       google_play: https://play.google.com/store/apps/details?id=ng.kiri.sherlock
