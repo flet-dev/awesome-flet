@@ -157,7 +157,7 @@ apps:
     tags: [accessibility, communication]
 
   - name: Proot Distro X11
-    tagline: Linux on Android, no root, no Termux. Run rootless Linux containers with a terminal, a real X11 display for desktops and GUI apps.
+    tagline: Linux on Android, no root. Run rootless Linux containers with a terminal, and a real X11 display for desktops and GUI apps.
     platforms: [android]
     stores:
       google_play: https://play.google.com/store/apps/details?id=ng.kiri.prootdistro
