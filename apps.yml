@@ -42,12 +42,12 @@ apps:
     website: https://www.foundation101.org
     tags: [commemoration, ukraine]
 
-  - name: Collab Shell
+  - name: Colab Shell
     tagline: Runs cloud notebooks and interactive terminals and manages files from a mobile device.
     platforms: [android]
     stores:
       google_play: https://play.google.com/store/apps/details?id=ng.kiri.collabshell
-    source: https://github.com/Nwokike/CollabShell
+    source: https://github.com/Nwokike/Colab
     tags: [developer-tools, notebooks, terminal]
 
   - name: Damning Details
