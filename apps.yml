@@ -156,6 +156,14 @@ apps:
       google_play: https://play.google.com/store/apps/details?id=com.pictogram
     tags: [accessibility, communication]
 
+  - name: Proot Distro X11
+    tagline: Runs Linux containers with terminals and native X11 desktops from Docker images, without root.
+    platforms: [android]
+    stores:
+      google_play: https://play.google.com/store/apps/details?id=ng.kiri.prootdistro
+    source: https://github.com/Nwokike/proot-distro
+    tags: [developer-tools, linux, terminal, x11]
+
   - name: PyGem
     tagline: Pass-and-play strategy game for two to four players, based on the board game Splendor.
     platforms: [web]
