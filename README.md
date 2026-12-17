@@ -201,6 +201,7 @@ Community-made reusable packages, frameworks, and components that extend what yo
 - [flet-stacked](https://github.com/osamalzabidi/flet-stacked) - A custom Flet control for managing multiple routes with smooth, animated transitions.
 - [Flet StoryBoard](https://github.com/SKbarbon/Flet_StoryBoard) - Visual UI builder for Flet front-ends.
 - [flet-toast](https://github.com/webtechmoz/flet-toast) - Customizable toast notifications with configurable position and duration.
+- - [flet-tray](https://github.com/AymeneBoudali/flet-tray) - System tray menus for Flet 1.x with themes, item icons, checkboxes, and live updates.
 - [flet-wcolors](https://github.com/osamalzabidi/flet-wcolors) - Named color collection for use in apps.
 - [flet-wizards](https://github.com/Alisonsantos77/flet-wizards) - Ready-made multi-step wizard templates with reactive state and theming.
 - [FletX](https://github.com/AllDotPy/FletX) - GetX-inspired reactive framework: state management, routing, dependency injection, and a CLI.
