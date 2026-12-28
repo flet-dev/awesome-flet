@@ -225,6 +225,7 @@ Community-made open-source apps and projects built with Flet — browse them to 
 - [Flet Media Library App](https://github.com/fazi-gondal/Flet-media-library/tree/main/examples/media_library_demo) - Full-featured production Flet application showcasing device media browsing, thumbnails, playback, camera and audio capture, permissions, media mutations, live updates, and automated testing with `flet-media-library`.
 - [flet_projects](https://github.com/LineIndent/flet_projects) - Collection of applications built with Flet.
 - [iBackep](https://github.com/redromnon/iBackep) - Lightweight GUI backup manager for iPhone and iPad on Linux.
+- [IwaraTool](https://github.com/Moeary/IwaraTool) - Cross-platform viewer and batch downloader for Iwara and Hanime1 videos, ASMR.one audio works, and Jellyfin or Emby servers, with a downloads library and a Docker server mode.
 - [Ki-nTree](https://github.com/sparkmicro/Ki-nTree) - Fast part creation for KiCad and InvenTree.
 - [MotoCheck](https://github.com/muhammadbindawar/motocheck) - Motorcycle pre-ride inspection checklist with ride verdicts, offline history, and an AI mechanic that explains faults.
 - [myPeriod](https://codeberg.org/etux/myPeriod) - Menstrual cycle tracking app.
